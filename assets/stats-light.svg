@@ -10,7 +10,7 @@
 
   <!-- Left panel: Activity -->
   <text x="28" y="34" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em">ACTIVITY · 12M</text>
-  <text x="400" y="34" text-anchor="end" fill="#1313ba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">506 contribs · 69d active</text>
+  <text x="400" y="34" text-anchor="end" fill="#1313ba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">513 contribs · 70d active</text>
 
   <rect x="28" y="50" width="87" height="48" rx="6" fill="#f6f8fa" stroke="#e5e9ef"/>
   <g transform="translate(92, 58) scale(0.82)" stroke="#8c959f" color="#8c959f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="4.5" cy="4" r="1.75"/><circle cx="4.5" cy="12" r="1.75"/><circle cx="11.5" cy="12" r="1.75"/><path d="M4.5 5.75v4.5M11.5 10.25V6.5A2.5 2.5 0 0 0 9 4H7.5"/></g>
@@ -29,20 +29,20 @@
   <text x="323" y="72" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="650">7d</text>
   <text x="323" y="89" fill="#59636e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Streak</text>
 
-  <rect x="28.0" y="148.6" width="25.5" height="11.4" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
+  <rect x="28.0" y="148.7" width="25.5" height="11.3" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <rect x="59.5" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <text x="72.2" y="176" text-anchor="middle" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Feb</text>
-  <rect x="91.0" y="153.9" width="25.5" height="6.1" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
-  <rect x="122.5" y="155.8" width="25.5" height="4.2" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
+  <rect x="91.0" y="154.0" width="25.5" height="6.0" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
+  <rect x="122.5" y="155.9" width="25.5" height="4.1" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <text x="135.2" y="176" text-anchor="middle" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Apr</text>
   <rect x="154.0" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <rect x="185.5" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <text x="198.2" y="176" text-anchor="middle" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Jun</text>
-  <rect x="217.0" y="117.1" width="25.5" height="42.9" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
+  <rect x="217.0" y="117.5" width="25.5" height="42.5" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <rect x="248.5" y="154.7" width="25.5" height="5.3" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <text x="261.2" y="176" text-anchor="middle" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Aug</text>
   <rect x="280.0" y="153.2" width="25.5" height="6.8" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
-  <rect x="311.5" y="133.8" width="25.5" height="26.2" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
+  <rect x="311.5" y="134.1" width="25.5" height="25.9" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
   <text x="324.2" y="176" text-anchor="middle" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Oct</text>
   <rect x="343.0" y="116.0" width="25.5" height="44.0" rx="2.5" fill="#1313ba" fill-opacity="0.95"/>
   <rect x="374.5" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#94a3b8" fill-opacity="0.72"/>
@@ -80,5 +80,5 @@
   <text x="656" y="146" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Other</text>
   <text x="808" y="146" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.8%</text>
 
-  <text x="812" y="176" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Updated 2026-12-01</text>
+  <text x="812" y="176" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Updated 2026-12-02</text>
 </svg>
