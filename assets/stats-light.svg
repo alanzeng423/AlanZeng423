@@ -10,7 +10,7 @@
 
   <!-- Left panel: Activity -->
   <text x="28" y="34" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em">ACTIVITY · 12M</text>
-  <text x="400" y="34" text-anchor="end" fill="#1313ba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">554 contribs · 76d active</text>
+  <text x="400" y="34" text-anchor="end" fill="#1313ba" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="600">554 contribs · 74d active</text>
 
   <rect x="28" y="50" width="87" height="48" rx="6" fill="#f6f8fa" stroke="#e5e9ef"/>
   <g transform="translate(92, 58) scale(0.82)" stroke="#8c959f" color="#8c959f" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" fill="none"><circle cx="4.5" cy="4" r="1.75"/><circle cx="4.5" cy="12" r="1.75"/><circle cx="11.5" cy="12" r="1.75"/><path d="M4.5 5.75v4.5M11.5 10.25V6.5A2.5 2.5 0 0 0 9 4H7.5"/></g>
@@ -80,5 +80,5 @@
   <text x="656" y="146" fill="#1f2328" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Other</text>
   <text x="808" y="146" text-anchor="end" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.7%</text>
 
-  <text x="812" y="176" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Updated 2026-12-19</text>
+  <text x="812" y="176" text-anchor="end" fill="#8c959f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Updated 2026-12-20</text>
 </svg>
