@@ -29,24 +29,24 @@
   <text x="323" y="72" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16.5" font-weight="650">7d</text>
   <text x="323" y="89" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="10.5">Streak</text>
 
-  <rect x="28.0" y="148.7" width="25.5" height="11.3" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <rect x="59.5" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <text x="72.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Feb</text>
-  <rect x="91.0" y="154.0" width="25.5" height="6.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <rect x="122.5" y="155.9" width="25.5" height="4.1" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <text x="135.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Apr</text>
+  <rect x="28.0" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <rect x="59.5" y="154.0" width="25.5" height="6.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <text x="72.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Mar</text>
+  <rect x="91.0" y="155.9" width="25.5" height="4.1" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <rect x="122.5" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <text x="135.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">May</text>
   <rect x="154.0" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <rect x="185.5" y="157.0" width="25.5" height="3.0" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <text x="198.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Jun</text>
-  <rect x="217.0" y="117.5" width="25.5" height="42.5" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <rect x="248.5" y="154.7" width="25.5" height="5.3" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <text x="261.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Aug</text>
-  <rect x="280.0" y="153.2" width="25.5" height="6.8" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <rect x="311.5" y="134.1" width="25.5" height="25.9" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <text x="324.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Oct</text>
-  <rect x="343.0" y="116.0" width="25.5" height="44.0" rx="2.5" fill="#7aa2f7" fill-opacity="0.95"/>
-  <rect x="374.5" y="140.8" width="25.5" height="19.2" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
-  <text x="387.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Dec</text>
+  <rect x="185.5" y="117.5" width="25.5" height="42.5" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <text x="198.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Jul</text>
+  <rect x="217.0" y="154.7" width="25.5" height="5.3" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <rect x="248.5" y="153.2" width="25.5" height="6.8" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <text x="261.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Sep</text>
+  <rect x="280.0" y="134.1" width="25.5" height="25.9" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <rect x="311.5" y="116.0" width="25.5" height="44.0" rx="2.5" fill="#7aa2f7" fill-opacity="0.95"/>
+  <text x="324.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Nov</text>
+  <rect x="343.0" y="140.8" width="25.5" height="19.2" rx="2.5" fill="#484f58" fill-opacity="0.72"/>
+  <rect x="374.5" y="157.5" width="25.5" height="2.5" rx="2.5" fill="#21262d" fill-opacity="1"/>
+  <text x="387.2" y="176" text-anchor="middle" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Jan</text>
 
   <!-- Right panel: Languages -->
   <text x="456" y="34" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" font-weight="600" letter-spacing="0.06em">TOP LANGUAGES · ORIGINAL REPOS</text>
@@ -80,5 +80,5 @@
   <text x="656" y="146" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" font-weight="500">Other</text>
   <text x="808" y="146" text-anchor="end" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5">0.6%</text>
 
-  <text x="812" y="176" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Updated 2026-12-31</text>
+  <text x="812" y="176" text-anchor="end" fill="#6e7681" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9.5">Updated 2027-01-01</text>
 </svg>
